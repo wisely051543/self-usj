@@ -8,18 +8,18 @@
   "currency": "JPY",
   "people": 1,
   "deep": true,
-  "fetchedAt": "2026-12-02T04:07:34.203Z",
-  "calendarStart": "2026-12-02",
-  "calendarEnd": "2027-06-02",
-  "latestDate": "2027-02-02",
+  "fetchedAt": "2026-12-03T03:46:44.874Z",
+  "calendarStart": "2026-12-03",
+  "calendarEnd": "2027-06-03",
+  "latestDate": "2027-02-03",
   "dates": [
     {
       "date": "2027-02-01",
       "dayOfWeek": 1,
       "available": true,
-      "availableUnits": 140,
-      "maxAvailable": 47,
-      "totalCapacity": 140,
+      "availableUnits": 137,
+      "maxAvailable": 46,
+      "totalCapacity": 137,
       "pricePerPerson": 13800,
       "formattedPrice": "¥13,800",
       "timeSlots": [
@@ -27,7 +27,7 @@
           "variantCode": "E4FBJ72D08A100",
           "from": "10:50",
           "to": "11:20",
-          "availableUnits": 47,
+          "availableUnits": 46,
           "events": [
             {
               "code": "EXP_FOH",
@@ -40,7 +40,7 @@
           "variantCode": "E4FBJ72D08A102",
           "from": "11:40",
           "to": "12:10",
-          "availableUnits": 2,
+          "availableUnits": 1,
           "events": [
             {
               "code": "EXP_FOH",
@@ -66,7 +66,7 @@
           "variantCode": "E4FBJ72D08A103",
           "from": "16:50",
           "to": "17:20",
-          "availableUnits": 47,
+          "availableUnits": 46,
           "events": [
             {
               "code": "EXP_FOH",
@@ -76,11 +76,102 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-02T04:07:35.298Z"
+      "slotsFetchedAt": "2026-12-03T03:46:46.565Z"
     },
     {
       "date": "2027-02-02",
       "dayOfWeek": 2,
+      "available": true,
+      "availableUnits": 234,
+      "maxAvailable": 44,
+      "totalCapacity": 234,
+      "pricePerPerson": 11800,
+      "formattedPrice": "¥11,800",
+      "timeSlots": [
+        {
+          "variantCode": "E4FBJ72C52A100",
+          "from": "10:10",
+          "to": "10:40",
+          "availableUnits": 41,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "10:10",
+              "to": "10:40"
+            }
+          ]
+        },
+        {
+          "variantCode": "E4FBJ72C52A104",
+          "from": "10:20",
+          "to": "10:50",
+          "availableUnits": 44,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "10:20",
+              "to": "10:50"
+            }
+          ]
+        },
+        {
+          "variantCode": "E4FBJ72C52A101",
+          "from": "10:40",
+          "to": "11:10",
+          "availableUnits": 44,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "10:40",
+              "to": "11:10"
+            }
+          ]
+        },
+        {
+          "variantCode": "E4FBJ72C52A103",
+          "from": "11:20",
+          "to": "11:50",
+          "availableUnits": 24,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "11:20",
+              "to": "11:50"
+            }
+          ]
+        },
+        {
+          "variantCode": "E4FBJ72C52A102",
+          "from": "11:30",
+          "to": "12:00",
+          "availableUnits": 43,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "11:30",
+              "to": "12:00"
+            }
+          ]
+        },
+        {
+          "variantCode": "E4FBJ72C52A105",
+          "from": "15:40",
+          "to": "16:10",
+          "availableUnits": 38,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "15:40",
+              "to": "16:10"
+            }
+          ]
+        }
+      ],
+      "slotsFetchedAt": "2026-12-03T03:46:46.565Z"
+    },
+    {
+      "date": "2027-02-03",
+      "dayOfWeek": 3,
       "available": true,
       "availableUnits": 244,
       "maxAvailable": 44,
@@ -167,14 +258,40 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-02T04:07:35.298Z"
+      "slotsFetchedAt": "2026-12-03T03:46:46.565Z"
     }
   ],
   "attractionNames": {
     "EXP_FOH": {
       "ja": "フライト・オブ・ザ・ヒッポグリフ™",
       "en": "Flight of the Hippogriff™"
+    },
+    "EXP_FLD": {
+      "ja": "ザ・フライング・ダイナソー",
+      "en": "The Flying Dinosaur"
+    },
+    "EXP_SFR": {
+      "ja": "スペース・ファンタジー・ザ・ライド",
+      "en": "Space Fantasy - The Ride"
+    },
+    "EXP_MNR": {
+      "ja": "ミニオン・ハチャメチャ・ライド",
+      "en": "Despicable Me: Minion Mayhem"
+    },
+    "EXP_FBJ": {
+      "ja": "ハリー・ポッター・アンド・ザ・フォービドゥン・ジャーニー™",
+      "en": "Harry Potter and the Forbidden Journey™"
+    },
+    "EXP_HDR": {
+      "ja": "ハリウッド・ドリーム・ザ・ライド",
+      "en": "Hollywood Dream - The Ride"
     }
   },
-  "nonTimedAttractions": []
+  "nonTimedAttractions": [
+    "EXP_FBJ",
+    "EXP_FLD",
+    "EXP_HDR",
+    "EXP_MNR",
+    "EXP_SFR"
+  ]
 }
