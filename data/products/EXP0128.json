@@ -8,10 +8,10 @@
   "currency": "JPY",
   "people": 1,
   "deep": true,
-  "fetchedAt": "2026-12-05T12:33:57.509Z",
-  "calendarStart": "2026-12-05",
-  "calendarEnd": "2027-06-05",
-  "latestDate": "2027-02-05",
+  "fetchedAt": "2026-12-05T20:56:09.552Z",
+  "calendarStart": "2026-12-06",
+  "calendarEnd": "2027-06-06",
+  "latestDate": "2027-02-06",
   "dates": [
     {
       "date": "2027-02-01",
@@ -76,7 +76,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-05T12:33:59.548Z"
+      "slotsFetchedAt": "2026-12-05T20:56:12.187Z"
     },
     {
       "date": "2027-02-02",
@@ -167,7 +167,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-05T12:33:59.548Z"
+      "slotsFetchedAt": "2026-12-05T20:56:12.187Z"
     },
     {
       "date": "2027-02-03",
@@ -258,7 +258,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-05T12:33:59.548Z"
+      "slotsFetchedAt": "2026-12-05T20:56:12.187Z"
     },
     {
       "date": "2027-02-04",
@@ -349,7 +349,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-05T12:33:59.548Z"
+      "slotsFetchedAt": "2026-12-05T20:56:12.187Z"
     },
     {
       "date": "2027-02-05",
@@ -414,7 +414,72 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-05T12:33:59.548Z"
+      "slotsFetchedAt": "2026-12-05T20:56:12.187Z"
+    },
+    {
+      "date": "2027-02-06",
+      "dayOfWeek": 6,
+      "available": true,
+      "availableUnits": 140,
+      "maxAvailable": 47,
+      "totalCapacity": 140,
+      "pricePerPerson": 11800,
+      "formattedPrice": "¥11,800",
+      "timeSlots": [
+        {
+          "variantCode": "E4FBJ72D08A100",
+          "from": "10:50",
+          "to": "11:20",
+          "availableUnits": 47,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "10:50",
+              "to": "11:20"
+            }
+          ]
+        },
+        {
+          "variantCode": "E4FBJ72D08A102",
+          "from": "11:40",
+          "to": "12:10",
+          "availableUnits": 4,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "11:40",
+              "to": "12:10"
+            }
+          ]
+        },
+        {
+          "variantCode": "E4FBJ72D08A101",
+          "from": "16:20",
+          "to": "16:50",
+          "availableUnits": 42,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "16:20",
+              "to": "16:50"
+            }
+          ]
+        },
+        {
+          "variantCode": "E4FBJ72D08A103",
+          "from": "16:50",
+          "to": "17:20",
+          "availableUnits": 47,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "16:50",
+              "to": "17:20"
+            }
+          ]
+        }
+      ],
+      "slotsFetchedAt": "2026-12-05T20:56:12.187Z"
     }
   ],
   "attractionNames": {
