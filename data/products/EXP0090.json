@@ -8,11 +8,23 @@
   "currency": "JPY",
   "people": 1,
   "deep": true,
-  "fetchedAt": "2026-12-17T02:06:07.101Z",
+  "fetchedAt": "2026-12-17T08:45:42.151Z",
   "calendarStart": "2026-12-17",
   "calendarEnd": "2027-06-17",
   "latestDate": "2027-01-21",
   "dates": [
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": 4,
+      "available": true,
+      "availableUnits": 41,
+      "maxAvailable": 21,
+      "totalCapacity": 41,
+      "pricePerPerson": 13800,
+      "formattedPrice": "¥13,800",
+      "timeSlots": null,
+      "slotsFetchedAt": null
+    },
     {
       "date": "2026-12-23",
       "dayOfWeek": 3,
@@ -414,7 +426,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2026-12-24",
@@ -791,15 +803,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-17T02:06:10.546Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2026-12-30",
       "dayOfWeek": 3,
       "available": true,
-      "availableUnits": 441,
+      "availableUnits": 433,
       "maxAvailable": 24,
-      "totalCapacity": 441,
+      "totalCapacity": 433,
       "pricePerPerson": 23800,
       "formattedPrice": "¥23,800",
       "timeSlots": [
@@ -921,23 +933,10 @@
           ]
         },
         {
-          "variantCode": "E4BDR02D48A064",
-          "from": "12:10",
-          "to": "12:40",
-          "availableUnits": 4,
-          "events": [
-            {
-              "code": "EXP_BDR",
-              "from": "12:10",
-              "to": "12:40"
-            }
-          ]
-        },
-        {
           "variantCode": "E4BDR02D48A048",
           "from": "12:20",
           "to": "12:50",
-          "availableUnits": 18,
+          "availableUnits": 14,
           "events": [
             {
               "code": "EXP_BDR",
@@ -1233,15 +1232,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-01",
       "dayOfWeek": 5,
       "available": true,
-      "availableUnits": 73,
+      "availableUnits": 66,
       "maxAvailable": 24,
-      "totalCapacity": 73,
+      "totalCapacity": 66,
       "pricePerPerson": 13800,
       "formattedPrice": "¥13,800",
       "timeSlots": [
@@ -1298,19 +1297,6 @@
           ]
         },
         {
-          "variantCode": "E4BDR02D65A087",
-          "from": "18:20",
-          "to": "18:50",
-          "availableUnits": 7,
-          "events": [
-            {
-              "code": "EXP_BDR",
-              "from": "18:20",
-              "to": "18:50"
-            }
-          ]
-        },
-        {
           "variantCode": "E4BDR02D65A088",
           "from": "18:30",
           "to": "19:00",
@@ -1350,15 +1336,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-02",
       "dayOfWeek": 6,
       "available": true,
-      "availableUnits": 409,
+      "availableUnits": 401,
       "maxAvailable": 30,
-      "totalCapacity": 409,
+      "totalCapacity": 401,
       "pricePerPerson": 17800,
       "formattedPrice": "¥17,800",
       "timeSlots": [
@@ -1379,7 +1365,7 @@
           "variantCode": "E4BDR02D65A096",
           "from": "11:00",
           "to": "11:30",
-          "availableUnits": 5,
+          "availableUnits": 1,
           "events": [
             {
               "code": "EXP_BDR",
@@ -1418,7 +1404,7 @@
           "variantCode": "E4BDR02D65A108",
           "from": "11:30",
           "to": "12:00",
-          "availableUnits": 16,
+          "availableUnits": 14,
           "events": [
             {
               "code": "EXP_BDR",
@@ -1613,7 +1599,7 @@
           "variantCode": "E4BDR02D65A104",
           "from": "16:50",
           "to": "17:20",
-          "availableUnits": 28,
+          "availableUnits": 26,
           "events": [
             {
               "code": "EXP_BDR",
@@ -1675,15 +1661,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-03",
       "dayOfWeek": 0,
       "available": true,
-      "availableUnits": 485,
+      "availableUnits": 477,
       "maxAvailable": 35,
-      "totalCapacity": 485,
+      "totalCapacity": 477,
       "pricePerPerson": 13800,
       "formattedPrice": "¥13,800",
       "timeSlots": [
@@ -1691,7 +1677,7 @@
           "variantCode": "E4BDR02D08A066",
           "from": "10:00",
           "to": "10:30",
-          "availableUnits": 10,
+          "availableUnits": 8,
           "events": [
             {
               "code": "EXP_BDR",
@@ -1756,7 +1742,7 @@
           "variantCode": "E4BDR02D08A071",
           "from": "11:00",
           "to": "11:30",
-          "availableUnits": 19,
+          "availableUnits": 15,
           "events": [
             {
               "code": "EXP_BDR",
@@ -1808,7 +1794,7 @@
           "variantCode": "E4BDR02D08A083",
           "from": "12:20",
           "to": "12:50",
-          "availableUnits": 22,
+          "availableUnits": 20,
           "events": [
             {
               "code": "EXP_BDR",
@@ -1974,15 +1960,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-17T02:06:10.546Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-05",
       "dayOfWeek": 2,
       "available": true,
-      "availableUnits": 632,
+      "availableUnits": 630,
       "maxAvailable": 26,
-      "totalCapacity": 632,
+      "totalCapacity": 630,
       "pricePerPerson": 15800,
       "formattedPrice": "¥15,800",
       "timeSlots": [
@@ -2107,7 +2093,7 @@
           "variantCode": "E4BDR02D65A139",
           "from": "11:50",
           "to": "12:20",
-          "availableUnits": 24,
+          "availableUnits": 22,
           "events": [
             {
               "code": "EXP_BDR",
@@ -2390,15 +2376,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-06",
       "dayOfWeek": 3,
       "available": true,
-      "availableUnits": 714,
+      "availableUnits": 708,
       "maxAvailable": 26,
-      "totalCapacity": 714,
+      "totalCapacity": 708,
       "pricePerPerson": 17800,
       "formattedPrice": "¥17,800",
       "timeSlots": [
@@ -2458,7 +2444,7 @@
           "variantCode": "E4BDR02D65A116",
           "from": "10:50",
           "to": "11:20",
-          "availableUnits": 26,
+          "availableUnits": 22,
           "events": [
             {
               "code": "EXP_BDR",
@@ -2471,7 +2457,7 @@
           "variantCode": "E4BDR02D65A132",
           "from": "11:00",
           "to": "11:30",
-          "availableUnits": 24,
+          "availableUnits": 22,
           "events": [
             {
               "code": "EXP_BDR",
@@ -2819,15 +2805,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-07",
       "dayOfWeek": 4,
       "available": true,
-      "availableUnits": 640,
+      "availableUnits": 638,
       "maxAvailable": 25,
-      "totalCapacity": 640,
+      "totalCapacity": 638,
       "pricePerPerson": 15800,
       "formattedPrice": "¥15,800",
       "timeSlots": [
@@ -3082,7 +3068,7 @@
           "variantCode": "E4BDR02D65A143",
           "from": "14:00",
           "to": "14:30",
-          "availableUnits": 19,
+          "availableUnits": 17,
           "events": [
             {
               "code": "EXP_BDR",
@@ -3248,15 +3234,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-08",
       "dayOfWeek": 5,
       "available": true,
-      "availableUnits": 647,
+      "availableUnits": 638,
       "maxAvailable": 26,
-      "totalCapacity": 647,
+      "totalCapacity": 638,
       "pricePerPerson": 13800,
       "formattedPrice": "¥13,800",
       "timeSlots": [
@@ -3264,7 +3250,7 @@
           "variantCode": "E4BDR02D65A110",
           "from": "10:00",
           "to": "10:30",
-          "availableUnits": 15,
+          "availableUnits": 13,
           "events": [
             {
               "code": "EXP_BDR",
@@ -3563,7 +3549,7 @@
           "variantCode": "E4BDR02D65A120",
           "from": "15:00",
           "to": "15:30",
-          "availableUnits": 16,
+          "availableUnits": 9,
           "events": [
             {
               "code": "EXP_BDR",
@@ -3677,7 +3663,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-09",
@@ -3898,7 +3884,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-10",
@@ -4054,7 +4040,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-11",
@@ -4275,15 +4261,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-12",
       "dayOfWeek": 2,
       "available": true,
-      "availableUnits": 150,
+      "availableUnits": 142,
       "maxAvailable": 20,
-      "totalCapacity": 150,
+      "totalCapacity": 142,
       "pricePerPerson": 11800,
       "formattedPrice": "¥11,800",
       "timeSlots": [
@@ -4382,7 +4368,7 @@
           "variantCode": "E4BDR02C52A032",
           "from": "11:30",
           "to": "12:00",
-          "availableUnits": 14,
+          "availableUnits": 12,
           "events": [
             {
               "code": "EXP_BDR",
@@ -4447,7 +4433,7 @@
           "variantCode": "E4BDR02C52A030",
           "from": "18:10",
           "to": "18:40",
-          "availableUnits": 9,
+          "availableUnits": 3,
           "events": [
             {
               "code": "EXP_BDR",
@@ -4483,7 +4469,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-13",
@@ -4704,15 +4690,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-14",
       "dayOfWeek": 4,
       "available": true,
-      "availableUnits": 132,
+      "availableUnits": 130,
       "maxAvailable": 18,
-      "totalCapacity": 132,
+      "totalCapacity": 130,
       "pricePerPerson": 11800,
       "formattedPrice": "¥11,800",
       "timeSlots": [
@@ -4798,7 +4784,7 @@
           "variantCode": "E4BDR02C52A033",
           "from": "11:20",
           "to": "11:50",
-          "availableUnits": 12,
+          "availableUnits": 10,
           "events": [
             {
               "code": "EXP_BDR",
@@ -4886,7 +4872,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-17T02:06:10.546Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-15",
@@ -5107,7 +5093,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-16",
@@ -5315,7 +5301,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-17",
@@ -5536,7 +5522,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-18",
@@ -5744,7 +5730,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-19",
@@ -5952,15 +5938,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-20",
       "dayOfWeek": 3,
       "available": true,
-      "availableUnits": 188,
+      "availableUnits": 186,
       "maxAvailable": 16,
-      "totalCapacity": 188,
+      "totalCapacity": 186,
       "pricePerPerson": 11800,
       "formattedPrice": "¥11,800",
       "timeSlots": [
@@ -6163,7 +6149,7 @@
           "variantCode": "E4BDR02D08A089",
           "from": "18:30",
           "to": "19:00",
-          "availableUnits": 10,
+          "availableUnits": 8,
           "events": [
             {
               "code": "EXP_BDR",
@@ -6173,7 +6159,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     },
     {
       "date": "2027-01-21",
@@ -6381,7 +6367,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-16T21:33:16.591Z"
+      "slotsFetchedAt": "2026-12-17T08:45:59.587Z"
     }
   ],
   "attractionNames": {
