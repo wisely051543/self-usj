@@ -8,7 +8,7 @@
   "currency": "JPY",
   "people": 1,
   "deep": true,
-  "fetchedAt": "2026-12-18T04:02:13.036Z",
+  "fetchedAt": "2026-12-18T10:29:33.986Z",
   "calendarStart": "2026-12-18",
   "calendarEnd": "2027-06-18",
   "latestDate": "2026-12-26",
@@ -17,9 +17,9 @@
       "date": "2026-12-19",
       "dayOfWeek": 6,
       "available": true,
-      "availableUnits": 29,
-      "maxAvailable": 28,
-      "totalCapacity": 29,
+      "availableUnits": 22,
+      "maxAvailable": 21,
+      "totalCapacity": 22,
       "pricePerPerson": 26900,
       "formattedPrice": "¥26,900",
       "timeSlots": [
@@ -50,7 +50,7 @@
           "variantCode": "E5MKC07Z01A030",
           "from": "14:30",
           "to": "16:30",
-          "availableUnits": 28,
+          "availableUnits": 21,
           "events": [
             {
               "code": "EXP_A_SNW",
@@ -70,120 +70,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-18T04:02:15.175Z"
+      "slotsFetchedAt": "2026-12-18T10:29:36.783Z"
     },
     {
       "date": "2026-12-20",
       "dayOfWeek": 0,
       "available": true,
-      "availableUnits": 123,
+      "availableUnits": 125,
       "maxAvailable": 70,
-      "totalCapacity": 123,
-      "pricePerPerson": 26900,
-      "formattedPrice": "¥26,900",
-      "timeSlots": [
-        {
-          "variantCode": "E5MKC07Z01A029",
-          "from": "11:10",
-          "to": "14:20",
-          "availableUnits": 1,
-          "events": [
-            {
-              "code": "EXP_VLC",
-              "from": "11:10",
-              "to": "11:40"
-            },
-            {
-              "code": "EXP_A_SNW",
-              "from": "13:20",
-              "to": "14:20"
-            },
-            {
-              "code": "EXP_MKC",
-              "from": "13:20",
-              "to": "13:50"
-            }
-          ]
-        },
-        {
-          "variantCode": "E5MKC07Z01A027",
-          "from": "11:20",
-          "to": "15:30",
-          "availableUnits": 1,
-          "events": [
-            {
-              "code": "EXP_A_SNW",
-              "from": "11:20",
-              "to": "12:20"
-            },
-            {
-              "code": "EXP_MKC",
-              "from": "11:20",
-              "to": "11:50"
-            },
-            {
-              "code": "EXP_VLC",
-              "from": "15:00",
-              "to": "15:30"
-            }
-          ]
-        },
-        {
-          "variantCode": "E5MKC07Z01A032",
-          "from": "13:20",
-          "to": "18:00",
-          "availableUnits": 51,
-          "events": [
-            {
-              "code": "EXP_A_SNW",
-              "from": "13:20",
-              "to": "14:20"
-            },
-            {
-              "code": "EXP_MKC",
-              "from": "13:20",
-              "to": "13:50"
-            },
-            {
-              "code": "EXP_VLC",
-              "from": "17:30",
-              "to": "18:00"
-            }
-          ]
-        },
-        {
-          "variantCode": "E5MKC07Z01A030",
-          "from": "14:30",
-          "to": "16:30",
-          "availableUnits": 70,
-          "events": [
-            {
-              "code": "EXP_A_SNW",
-              "from": "14:30",
-              "to": "15:30"
-            },
-            {
-              "code": "EXP_MKC",
-              "from": "14:30",
-              "to": "15:00"
-            },
-            {
-              "code": "EXP_VLC",
-              "from": "16:00",
-              "to": "16:30"
-            }
-          ]
-        }
-      ],
-      "slotsFetchedAt": "2026-12-18T04:02:15.175Z"
-    },
-    {
-      "date": "2026-12-23",
-      "dayOfWeek": 3,
-      "available": true,
-      "availableUnits": 66,
-      "maxAvailable": 40,
-      "totalCapacity": 66,
+      "totalCapacity": 125,
       "pricePerPerson": 26900,
       "formattedPrice": "¥26,900",
       "timeSlots": [
@@ -237,6 +132,147 @@
           "variantCode": "E5MKC07Z01A031",
           "from": "11:20",
           "to": "14:00",
+          "availableUnits": 2,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "11:20",
+              "to": "12:20"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "11:20",
+              "to": "11:50"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "13:30",
+              "to": "14:00"
+            }
+          ]
+        },
+        {
+          "variantCode": "E5MKC07Z01A032",
+          "from": "13:20",
+          "to": "18:00",
+          "availableUnits": 51,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "13:20",
+              "to": "14:20"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "13:20",
+              "to": "13:50"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "17:30",
+              "to": "18:00"
+            }
+          ]
+        },
+        {
+          "variantCode": "E5MKC07Z01A030",
+          "from": "14:30",
+          "to": "16:30",
+          "availableUnits": 70,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "14:30",
+              "to": "15:30"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "14:30",
+              "to": "15:00"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "16:00",
+              "to": "16:30"
+            }
+          ]
+        }
+      ],
+      "slotsFetchedAt": "2026-12-18T10:29:36.783Z"
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": 2,
+      "available": true,
+      "availableUnits": 4,
+      "maxAvailable": 4,
+      "totalCapacity": 4,
+      "pricePerPerson": 26900,
+      "formattedPrice": "¥26,900",
+      "timeSlots": [
+        {
+          "variantCode": "E5MKC07Z01A032",
+          "from": "13:20",
+          "to": "18:00",
+          "availableUnits": 4,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "13:20",
+              "to": "14:20"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "13:20",
+              "to": "13:50"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "17:30",
+              "to": "18:00"
+            }
+          ]
+        }
+      ],
+      "slotsFetchedAt": "2026-12-18T10:29:36.783Z"
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": 3,
+      "available": true,
+      "availableUnits": 62,
+      "maxAvailable": 40,
+      "totalCapacity": 62,
+      "pricePerPerson": 26900,
+      "formattedPrice": "¥26,900",
+      "timeSlots": [
+        {
+          "variantCode": "E5MKC07Z01A029",
+          "from": "11:10",
+          "to": "14:20",
+          "availableUnits": 1,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "11:10",
+              "to": "11:40"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "13:20",
+              "to": "14:20"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "13:20",
+              "to": "13:50"
+            }
+          ]
+        },
+        {
+          "variantCode": "E5MKC07Z01A031",
+          "from": "11:20",
+          "to": "14:00",
           "availableUnits": 1,
           "events": [
             {
@@ -260,7 +296,7 @@
           "variantCode": "E5MKC07Z01A032",
           "from": "13:20",
           "to": "18:00",
-          "availableUnits": 23,
+          "availableUnits": 20,
           "events": [
             {
               "code": "EXP_A_SNW",
@@ -303,15 +339,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-18T04:02:15.175Z"
+      "slotsFetchedAt": "2026-12-18T10:29:36.783Z"
     },
     {
       "date": "2026-12-24",
       "dayOfWeek": 4,
       "available": true,
-      "availableUnits": 89,
+      "availableUnits": 85,
       "maxAvailable": 48,
-      "totalCapacity": 89,
+      "totalCapacity": 85,
       "pricePerPerson": 28900,
       "formattedPrice": "¥28,900",
       "timeSlots": [
@@ -365,7 +401,7 @@
           "variantCode": "E5MKC07Z01A030",
           "from": "14:30",
           "to": "16:30",
-          "availableUnits": 40,
+          "availableUnits": 36,
           "events": [
             {
               "code": "EXP_A_SNW",
@@ -385,15 +421,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-18T04:02:15.175Z"
+      "slotsFetchedAt": "2026-12-18T10:29:36.783Z"
     },
     {
       "date": "2026-12-25",
       "dayOfWeek": 5,
       "available": true,
-      "availableUnits": 5,
-      "maxAvailable": 3,
-      "totalCapacity": 5,
+      "availableUnits": 3,
+      "maxAvailable": 1,
+      "totalCapacity": 3,
       "pricePerPerson": 26900,
       "formattedPrice": "¥26,900",
       "timeSlots": [
@@ -447,7 +483,7 @@
           "variantCode": "E5MKC07Z01A030",
           "from": "14:30",
           "to": "16:30",
-          "availableUnits": 3,
+          "availableUnits": 1,
           "events": [
             {
               "code": "EXP_A_SNW",
@@ -467,7 +503,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-17T23:47:49.388Z"
+      "slotsFetchedAt": "2026-12-18T10:29:36.783Z"
     },
     {
       "date": "2026-12-26",
@@ -503,7 +539,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-17T23:47:49.388Z"
+      "slotsFetchedAt": "2026-12-18T10:29:36.783Z"
     }
   ],
   "attractionNames": {
