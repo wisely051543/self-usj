@@ -8,10 +8,10 @@
   "currency": "JPY",
   "people": 1,
   "deep": true,
-  "fetchedAt": "2026-12-19T11:34:33.274Z",
-  "calendarStart": "2026-12-19",
-  "calendarEnd": "2027-06-19",
-  "latestDate": "2027-02-17",
+  "fetchedAt": "2026-12-19T16:37:26.302Z",
+  "calendarStart": "2026-12-20",
+  "calendarEnd": "2027-06-20",
+  "latestDate": "2027-02-20",
   "dates": [
     {
       "date": "2027-01-16",
@@ -379,7 +379,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-19T05:42:17.730Z"
+      "slotsFetchedAt": "2026-12-19T16:37:30.106Z"
     },
     {
       "date": "2027-01-31",
@@ -525,9 +525,9 @@
       "date": "2027-02-13",
       "dayOfWeek": 6,
       "available": true,
-      "availableUnits": 18,
-      "maxAvailable": 3,
-      "totalCapacity": 18,
+      "availableUnits": 21,
+      "maxAvailable": 5,
+      "totalCapacity": 21,
       "pricePerPerson": 25900,
       "formattedPrice": "¥25,900",
       "timeSlots": [
@@ -684,40 +684,40 @@
           ]
         },
         {
-          "variantCode": "E8DKT03D63A013",
-          "from": "11:00",
-          "to": "19:00",
+          "variantCode": "E8DKT03D63A021",
+          "from": "10:50",
+          "to": "18:50",
           "availableUnits": 1,
           "events": [
             {
-              "code": "EXP_VLC",
-              "from": "11:00",
-              "to": "11:30"
-            },
-            {
               "code": "EXP_A_SNW",
-              "from": "13:30",
-              "to": "14:30"
+              "from": "10:50",
+              "to": "11:50"
             },
             {
               "code": "EXP_MKC",
-              "from": "13:30",
-              "to": "14:00"
+              "from": "10:50",
+              "to": "11:20"
             },
             {
               "code": "EXP_YSA",
-              "from": "14:00",
-              "to": "14:30"
+              "from": "11:20",
+              "to": "11:50"
             },
             {
               "code": "EXP_DKT",
-              "from": "14:30",
-              "to": "15:00"
+              "from": "11:50",
+              "to": "12:20"
             },
             {
               "code": "EXP_FOH",
-              "from": "18:30",
-              "to": "19:00"
+              "from": "17:10",
+              "to": "17:40"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "18:20",
+              "to": "18:50"
             }
           ]
         },
@@ -725,7 +725,7 @@
           "variantCode": "E8DKT03D63A026",
           "from": "11:30",
           "to": "18:50",
-          "availableUnits": 2,
+          "availableUnits": 5,
           "events": [
             {
               "code": "EXP_VLC",
@@ -950,15 +950,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-19T11:34:36.342Z"
+      "slotsFetchedAt": "2026-12-19T16:37:30.106Z"
     },
     {
       "date": "2027-02-14",
       "dayOfWeek": 0,
       "available": true,
-      "availableUnits": 63,
-      "maxAvailable": 20,
-      "totalCapacity": 63,
+      "availableUnits": 51,
+      "maxAvailable": 19,
+      "totalCapacity": 51,
       "pricePerPerson": 23900,
       "formattedPrice": "¥23,900",
       "timeSlots": [
@@ -1194,7 +1194,7 @@
           "variantCode": "E8DKT03D65A065",
           "from": "12:30",
           "to": "19:30",
-          "availableUnits": 20,
+          "availableUnits": 8,
           "events": [
             {
               "code": "EXP_VLC",
@@ -1419,7 +1419,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-19T05:42:17.730Z"
+      "slotsFetchedAt": "2026-12-19T16:37:30.106Z"
     },
     {
       "date": "2027-02-17",
@@ -1585,6 +1585,665 @@
         }
       ],
       "slotsFetchedAt": "2026-12-19T11:34:36.342Z"
+    },
+    {
+      "date": "2027-02-20",
+      "dayOfWeek": 6,
+      "available": true,
+      "availableUnits": 550,
+      "maxAvailable": 66,
+      "totalCapacity": 550,
+      "pricePerPerson": 25900,
+      "formattedPrice": "¥25,900",
+      "timeSlots": [
+        {
+          "variantCode": "E8DKT03D65A081",
+          "from": "10:00",
+          "to": "18:50",
+          "availableUnits": 44,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "10:00",
+              "to": "10:30"
+            },
+            {
+              "code": "EXP_FOH",
+              "from": "12:30",
+              "to": "13:00"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "17:20",
+              "to": "18:20"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "17:20",
+              "to": "17:50"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "17:50",
+              "to": "18:20"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "18:20",
+              "to": "18:50"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A076",
+          "from": "10:10",
+          "to": "16:00",
+          "availableUnits": 40,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "10:10",
+              "to": "10:40"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "11:40",
+              "to": "12:40"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "11:40",
+              "to": "12:10"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "12:10",
+              "to": "12:40"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "12:40",
+              "to": "13:10"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "15:30",
+              "to": "16:00"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A067",
+          "from": "10:30",
+          "to": "16:50",
+          "availableUnits": 12,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "10:30",
+              "to": "11:00"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "13:40",
+              "to": "14:10"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "15:20",
+              "to": "16:20"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "15:20",
+              "to": "15:50"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "15:50",
+              "to": "16:20"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "16:20",
+              "to": "16:50"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A074",
+          "from": "10:40",
+          "to": "17:00",
+          "availableUnits": 6,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "10:40",
+              "to": "11:10"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "12:50",
+              "to": "13:20"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "15:30",
+              "to": "16:30"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "15:30",
+              "to": "16:00"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "16:00",
+              "to": "16:30"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "16:30",
+              "to": "17:00"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A066",
+          "from": "10:50",
+          "to": "19:50",
+          "availableUnits": 44,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "10:50",
+              "to": "11:50"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "10:50",
+              "to": "11:20"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "11:20",
+              "to": "11:50"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "11:50",
+              "to": "12:20"
+            },
+            {
+              "code": "EXP_FOH",
+              "from": "16:40",
+              "to": "17:10"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "19:20",
+              "to": "19:50"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A078",
+          "from": "11:00",
+          "to": "20:00",
+          "availableUnits": 2,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "11:00",
+              "to": "11:30"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "16:10",
+              "to": "17:10"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "16:10",
+              "to": "16:40"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "16:40",
+              "to": "17:10"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "17:10",
+              "to": "17:40"
+            },
+            {
+              "code": "EXP_FOH",
+              "from": "19:30",
+              "to": "20:00"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A080",
+          "from": "11:00",
+          "to": "19:20",
+          "availableUnits": 47,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "11:00",
+              "to": "11:30"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "16:40",
+              "to": "17:40"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "16:40",
+              "to": "17:10"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "17:10",
+              "to": "17:40"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "17:40",
+              "to": "18:10"
+            },
+            {
+              "code": "EXP_FOH",
+              "from": "18:50",
+              "to": "19:20"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A071",
+          "from": "11:20",
+          "to": "18:30",
+          "availableUnits": 44,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "11:20",
+              "to": "12:20"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "11:20",
+              "to": "11:50"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "11:50",
+              "to": "12:20"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "12:20",
+              "to": "12:50"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "14:40",
+              "to": "15:10"
+            },
+            {
+              "code": "EXP_FOH",
+              "from": "18:00",
+              "to": "18:30"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A075",
+          "from": "11:50",
+          "to": "18:30",
+          "availableUnits": 38,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "11:50",
+              "to": "12:50"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "11:50",
+              "to": "12:20"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "12:20",
+              "to": "12:50"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "12:50",
+              "to": "13:20"
+            },
+            {
+              "code": "EXP_FOH",
+              "from": "16:10",
+              "to": "16:40"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "18:00",
+              "to": "18:30"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A082",
+          "from": "12:10",
+          "to": "17:00",
+          "availableUnits": 42,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "12:10",
+              "to": "12:40"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "13:50",
+              "to": "14:20"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "15:30",
+              "to": "16:30"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "15:30",
+              "to": "16:00"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "16:00",
+              "to": "16:30"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "16:30",
+              "to": "17:00"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A065",
+          "from": "12:30",
+          "to": "19:30",
+          "availableUnits": 66,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "12:30",
+              "to": "13:00"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "15:40",
+              "to": "16:40"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "15:40",
+              "to": "16:10"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "16:10",
+              "to": "16:40"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "16:40",
+              "to": "17:10"
+            },
+            {
+              "code": "EXP_FOH",
+              "from": "19:00",
+              "to": "19:30"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A070",
+          "from": "12:30",
+          "to": "19:00",
+          "availableUnits": 17,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "12:30",
+              "to": "13:00"
+            },
+            {
+              "code": "EXP_FOH",
+              "from": "15:50",
+              "to": "16:20"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "17:30",
+              "to": "18:30"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "17:30",
+              "to": "18:00"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "18:00",
+              "to": "18:30"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "18:30",
+              "to": "19:00"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A079",
+          "from": "12:30",
+          "to": "19:00",
+          "availableUnits": 25,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "12:30",
+              "to": "13:00"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "14:10",
+              "to": "15:10"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "14:10",
+              "to": "14:40"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "14:40",
+              "to": "15:10"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "15:10",
+              "to": "15:40"
+            },
+            {
+              "code": "EXP_FOH",
+              "from": "18:30",
+              "to": "19:00"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A068",
+          "from": "12:40",
+          "to": "18:50",
+          "availableUnits": 5,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "12:40",
+              "to": "13:10"
+            },
+            {
+              "code": "EXP_FOH",
+              "from": "14:20",
+              "to": "14:50"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "17:20",
+              "to": "18:20"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "17:20",
+              "to": "17:50"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "17:50",
+              "to": "18:20"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "18:20",
+              "to": "18:50"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A069",
+          "from": "12:50",
+          "to": "19:30",
+          "availableUnits": 44,
+          "events": [
+            {
+              "code": "EXP_FOH",
+              "from": "12:50",
+              "to": "13:20"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "14:30",
+              "to": "15:30"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "14:30",
+              "to": "15:00"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "15:00",
+              "to": "15:30"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "15:30",
+              "to": "16:00"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "19:00",
+              "to": "19:30"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A072",
+          "from": "13:30",
+          "to": "18:40",
+          "availableUnits": 44,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "13:30",
+              "to": "14:30"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "13:30",
+              "to": "14:00"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "14:00",
+              "to": "14:30"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "14:30",
+              "to": "15:00"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "16:10",
+              "to": "16:40"
+            },
+            {
+              "code": "EXP_FOH",
+              "from": "18:10",
+              "to": "18:40"
+            }
+          ]
+        },
+        {
+          "variantCode": "E8DKT03D65A073",
+          "from": "13:40",
+          "to": "18:30",
+          "availableUnits": 30,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "13:40",
+              "to": "14:40"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "13:40",
+              "to": "14:10"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "14:10",
+              "to": "14:40"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "14:40",
+              "to": "15:10"
+            },
+            {
+              "code": "EXP_FOH",
+              "from": "15:50",
+              "to": "16:20"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "18:00",
+              "to": "18:30"
+            }
+          ]
+        }
+      ],
+      "slotsFetchedAt": "2026-12-19T16:37:30.106Z"
     }
   ],
   "attractionNames": {
