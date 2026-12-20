@@ -8,7 +8,7 @@
   "currency": "JPY",
   "people": 1,
   "deep": true,
-  "fetchedAt": "2026-12-19T23:21:25.400Z",
+  "fetchedAt": "2026-12-20T02:11:04.589Z",
   "calendarStart": "2026-12-20",
   "calendarEnd": "2027-06-20",
   "latestDate": "2026-12-26",
@@ -326,15 +326,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-19T20:05:39.673Z"
+      "slotsFetchedAt": "2026-12-20T02:11:06.186Z"
     },
     {
       "date": "2026-12-26",
       "dayOfWeek": 6,
       "available": true,
-      "availableUnits": 1,
+      "availableUnits": 2,
       "maxAvailable": 1,
-      "totalCapacity": 1,
+      "totalCapacity": 2,
       "pricePerPerson": 26800,
       "formattedPrice": "¥26,800",
       "timeSlots": [
@@ -360,9 +360,32 @@
               "to": "19:00"
             }
           ]
+        },
+        {
+          "variantCode": "E4DKT16D56A112",
+          "from": "19:00",
+          "to": "20:00",
+          "availableUnits": 1,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "19:00",
+              "to": "20:00"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "19:00",
+              "to": "19:30"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "19:30",
+              "to": "20:00"
+            }
+          ]
         }
       ],
-      "slotsFetchedAt": "2026-12-19T23:21:27.115Z"
+      "slotsFetchedAt": "2026-12-20T02:11:06.186Z"
     }
   ],
   "attractionNames": {
