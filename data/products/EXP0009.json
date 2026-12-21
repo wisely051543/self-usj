@@ -8,11 +8,47 @@
   "currency": "JPY",
   "people": 1,
   "deep": true,
-  "fetchedAt": "2026-12-21T01:53:21.111Z",
+  "fetchedAt": "2026-12-21T08:26:04.802Z",
   "calendarStart": "2026-12-21",
   "calendarEnd": "2027-06-21",
   "latestDate": "2026-12-25",
   "dates": [
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": 1,
+      "available": true,
+      "availableUnits": 5,
+      "maxAvailable": 5,
+      "totalCapacity": 5,
+      "pricePerPerson": 22800,
+      "formattedPrice": "¥22,800",
+      "timeSlots": [
+        {
+          "variantCode": "E4DKT16D65A251",
+          "from": "19:00",
+          "to": "20:00",
+          "availableUnits": 5,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "19:00",
+              "to": "20:00"
+            },
+            {
+              "code": "EXP_YSA",
+              "from": "19:00",
+              "to": "19:30"
+            },
+            {
+              "code": "EXP_DKT",
+              "from": "19:30",
+              "to": "20:00"
+            }
+          ]
+        }
+      ],
+      "slotsFetchedAt": "2026-12-21T08:26:06.873Z"
+    },
     {
       "date": "2026-12-23",
       "dayOfWeek": 3,
@@ -93,15 +129,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-21T01:53:22.172Z"
+      "slotsFetchedAt": "2026-12-21T08:26:06.873Z"
     },
     {
       "date": "2026-12-24",
       "dayOfWeek": 4,
       "available": true,
-      "availableUnits": 16,
-      "maxAvailable": 14,
-      "totalCapacity": 16,
+      "availableUnits": 14,
+      "maxAvailable": 12,
+      "totalCapacity": 14,
       "pricePerPerson": 22800,
       "formattedPrice": "¥22,800",
       "timeSlots": [
@@ -155,7 +191,7 @@
           "variantCode": "E4DKT16D48A039",
           "from": "18:30",
           "to": "19:30",
-          "availableUnits": 14,
+          "availableUnits": 12,
           "events": [
             {
               "code": "EXP_A_SNW",
@@ -175,7 +211,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-20T22:45:16.275Z"
+      "slotsFetchedAt": "2026-12-21T08:26:06.873Z"
     },
     {
       "date": "2026-12-25",
@@ -303,7 +339,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-20T22:45:16.275Z"
+      "slotsFetchedAt": "2026-12-21T08:26:06.873Z"
     }
   ],
   "attractionNames": {
