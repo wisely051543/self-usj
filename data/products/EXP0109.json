@@ -8,18 +8,18 @@
   "currency": "JPY",
   "people": 1,
   "deep": true,
-  "fetchedAt": "2026-12-26T14:50:30.200Z",
-  "calendarStart": "2026-12-26",
-  "calendarEnd": "2027-06-26",
+  "fetchedAt": "2026-12-26T19:23:00.995Z",
+  "calendarStart": "2026-12-27",
+  "calendarEnd": "2027-06-27",
   "latestDate": "2026-12-31",
   "dates": [
     {
       "date": "2026-12-28",
       "dayOfWeek": 1,
       "available": true,
-      "availableUnits": 295,
+      "availableUnits": 291,
       "maxAvailable": 110,
-      "totalCapacity": 295,
+      "totalCapacity": 291,
       "pricePerPerson": 21800,
       "formattedPrice": "¥21,800",
       "timeSlots": [
@@ -40,7 +40,7 @@
           "variantCode": "E4FBJ65D56A005",
           "from": "18:40",
           "to": "19:10",
-          "availableUnits": 17,
+          "availableUnits": 13,
           "events": [
             {
               "code": "EXP_VLC",
@@ -89,18 +89,31 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-26T14:50:32.611Z"
+      "slotsFetchedAt": "2026-12-26T19:23:01.952Z"
     },
     {
       "date": "2026-12-29",
       "dayOfWeek": 2,
       "available": true,
-      "availableUnits": 254,
+      "availableUnits": 249,
       "maxAvailable": 101,
-      "totalCapacity": 254,
+      "totalCapacity": 249,
       "pricePerPerson": 21800,
       "formattedPrice": "¥21,800",
       "timeSlots": [
+        {
+          "variantCode": "E4FBJ65D56A003",
+          "from": "11:20",
+          "to": "11:50",
+          "availableUnits": 1,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "11:20",
+              "to": "11:50"
+            }
+          ]
+        },
         {
           "variantCode": "E4FBJ65D56A005",
           "from": "18:40",
@@ -118,7 +131,7 @@
           "variantCode": "E4FBJ65D56A014",
           "from": "19:10",
           "to": "19:40",
-          "availableUnits": 60,
+          "availableUnits": 54,
           "events": [
             {
               "code": "EXP_VLC",
@@ -154,7 +167,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-26T14:50:32.611Z"
+      "slotsFetchedAt": "2026-12-26T19:23:01.952Z"
     },
     {
       "date": "2026-12-31",
