@@ -8,11 +8,42 @@
   "currency": "JPY",
   "people": 1,
   "deep": true,
-  "fetchedAt": "2026-12-25T16:24:09.879Z",
+  "fetchedAt": "2026-12-26T07:48:13.243Z",
   "calendarStart": "2026-12-26",
   "calendarEnd": "2027-06-26",
   "latestDate": "2026-12-30",
   "dates": [
+    {
+      "date": "2026-12-26",
+      "dayOfWeek": 6,
+      "available": true,
+      "availableUnits": 24,
+      "maxAvailable": 24,
+      "totalCapacity": 24,
+      "pricePerPerson": 22800,
+      "formattedPrice": "¥22,800",
+      "timeSlots": [
+        {
+          "variantCode": "E4MKC47D56A002",
+          "from": "19:30",
+          "to": "20:30",
+          "availableUnits": 24,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "19:30",
+              "to": "20:30"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "19:30",
+              "to": "20:00"
+            }
+          ]
+        }
+      ],
+      "slotsFetchedAt": "2026-12-26T07:48:14.261Z"
+    },
     {
       "date": "2026-12-30",
       "dayOfWeek": 3,
@@ -42,7 +73,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-25T16:24:10.803Z"
+      "slotsFetchedAt": "2026-12-26T07:48:14.261Z"
     }
   ],
   "attractionNames": {
