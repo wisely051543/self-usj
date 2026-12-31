@@ -8,10 +8,10 @@
   "currency": "JPY",
   "people": 1,
   "deep": true,
-  "fetchedAt": "2026-12-31T07:46:11.609Z",
-  "calendarStart": "2026-12-31",
+  "fetchedAt": "2026-12-31T16:04:33.706Z",
+  "calendarStart": "2027-01-01",
   "calendarEnd": "2027-07-01",
-  "latestDate": "2027-03-03",
+  "latestDate": "2027-03-04",
   "dates": [
     {
       "date": "2027-02-28",
@@ -47,15 +47,15 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-31T07:46:13.622Z"
+      "slotsFetchedAt": "2026-12-31T16:04:36.692Z"
     },
     {
       "date": "2027-03-01",
       "dayOfWeek": 1,
       "available": true,
-      "availableUnits": 635,
+      "availableUnits": 632,
       "maxAvailable": 115,
-      "totalCapacity": 635,
+      "totalCapacity": 632,
       "pricePerPerson": 16800,
       "formattedPrice": "¥16,800",
       "timeSlots": [
@@ -247,7 +247,7 @@
           "variantCode": "E5MKC13D08A001",
           "from": "17:10",
           "to": "19:20",
-          "availableUnits": 90,
+          "availableUnits": 87,
           "events": [
             {
               "code": "EXP_VLC",
@@ -267,7 +267,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-31T07:46:13.622Z"
+      "slotsFetchedAt": "2026-12-31T16:04:36.692Z"
     },
     {
       "date": "2027-03-02",
@@ -372,7 +372,7 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-31T07:46:13.622Z"
+      "slotsFetchedAt": "2026-12-31T16:04:36.692Z"
     },
     {
       "date": "2027-03-03",
@@ -454,7 +454,227 @@
           ]
         }
       ],
-      "slotsFetchedAt": "2026-12-31T07:46:13.622Z"
+      "slotsFetchedAt": "2026-12-31T16:04:36.692Z"
+    },
+    {
+      "date": "2027-03-04",
+      "dayOfWeek": 4,
+      "available": true,
+      "availableUnits": 631,
+      "maxAvailable": 115,
+      "totalCapacity": 631,
+      "pricePerPerson": 16800,
+      "formattedPrice": "¥16,800",
+      "timeSlots": [
+        {
+          "variantCode": "E5MKC13D08A002",
+          "from": "10:10",
+          "to": "13:40",
+          "availableUnits": 100,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "10:10",
+              "to": "10:40"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "12:40",
+              "to": "13:40"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "12:40",
+              "to": "13:10"
+            }
+          ]
+        },
+        {
+          "variantCode": "E5MKC13D08A005",
+          "from": "10:20",
+          "to": "19:00",
+          "availableUnits": 94,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "10:20",
+              "to": "10:50"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "18:00",
+              "to": "19:00"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "18:00",
+              "to": "18:30"
+            }
+          ]
+        },
+        {
+          "variantCode": "E5MKC13D08A004",
+          "from": "11:10",
+          "to": "17:50",
+          "availableUnits": 59,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "11:10",
+              "to": "12:10"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "11:10",
+              "to": "11:40"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "17:20",
+              "to": "17:50"
+            }
+          ]
+        },
+        {
+          "variantCode": "E5MKC13D08A007",
+          "from": "11:20",
+          "to": "19:10",
+          "availableUnits": 115,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "11:20",
+              "to": "11:50"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "18:10",
+              "to": "19:10"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "18:10",
+              "to": "18:40"
+            }
+          ]
+        },
+        {
+          "variantCode": "E5MKC13D08A006",
+          "from": "12:10",
+          "to": "16:10",
+          "availableUnits": 42,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "12:10",
+              "to": "12:40"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "15:10",
+              "to": "16:10"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "15:10",
+              "to": "15:40"
+            }
+          ]
+        },
+        {
+          "variantCode": "E5MKC13D08A003",
+          "from": "14:40",
+          "to": "19:30",
+          "availableUnits": 72,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "14:40",
+              "to": "15:10"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "18:30",
+              "to": "19:30"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "18:30",
+              "to": "19:00"
+            }
+          ]
+        },
+        {
+          "variantCode": "E5MKC13D08A009",
+          "from": "15:50",
+          "to": "18:30",
+          "availableUnits": 35,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "15:50",
+              "to": "16:50"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "15:50",
+              "to": "16:20"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "18:00",
+              "to": "18:30"
+            }
+          ]
+        },
+        {
+          "variantCode": "E5MKC13D08A008",
+          "from": "16:50",
+          "to": "18:50",
+          "availableUnits": 24,
+          "events": [
+            {
+              "code": "EXP_A_SNW",
+              "from": "16:50",
+              "to": "17:50"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "16:50",
+              "to": "17:20"
+            },
+            {
+              "code": "EXP_VLC",
+              "from": "18:20",
+              "to": "18:50"
+            }
+          ]
+        },
+        {
+          "variantCode": "E5MKC13D08A001",
+          "from": "17:10",
+          "to": "19:20",
+          "availableUnits": 90,
+          "events": [
+            {
+              "code": "EXP_VLC",
+              "from": "17:10",
+              "to": "17:40"
+            },
+            {
+              "code": "EXP_A_SNW",
+              "from": "18:20",
+              "to": "19:20"
+            },
+            {
+              "code": "EXP_MKC",
+              "from": "18:20",
+              "to": "18:50"
+            }
+          ]
+        }
+      ],
+      "slotsFetchedAt": "2026-12-31T16:04:36.692Z"
     }
   ],
   "attractionNames": {
